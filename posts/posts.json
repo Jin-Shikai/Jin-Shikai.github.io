@@ -1,0 +1,43 @@
+{
+  "posts": [
+    {
+      "slug": "mlir-barrier-capture-analysis",
+      "date": "2026-12-15",
+      "title": "[mlir][gpu] Fix capture analysis in barrier elimination",
+      "summary": {
+        "en": "gpu-eliminate-barriers deleted a gpu.barrier the kernel needed when memory was read through arith.select. The cause was the pass's capture analysis.",
+        "zh": "内存通过 arith.select 被读取时，gpu-eliminate-barriers 会删掉 kernel 需要的 gpu.barrier。原因在 pass 的捕获分析里。"
+      },
+      "facts": [
+        {
+          "label": {
+            "en": "Pull request",
+            "zh": "PR"
+          },
+          "text": "llvm/llvm-project #246975",
+          "href": "https://github.com/llvm/llvm-project/pull/246975"
+        },
+        {
+          "label": {
+            "en": "Issue",
+            "zh": "Issue"
+          },
+          "text": "llvm/llvm-project #246528",
+          "href": "https://github.com/llvm/llvm-project/issues/246528"
+        },
+        {
+          "label": {
+            "en": "Commit",
+            "zh": "提交"
+          },
+          "text": "ce9c683",
+          "note": {
+            "en": ", merged 9 December 2026",
+            "zh": "，2026 年 12 月 9 日合入"
+          },
+          "href": "https://github.com/llvm/llvm-project/commit/ce9c683c2abfc83d006661d1c8b9a21822c12776"
+        }
+      ]
+    }
+  ]
+}

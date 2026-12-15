@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fg" viewBox="0 0 720 250" width="720" height="250">
+<style>
+.fg text{font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:13px;fill:var(--ink,#151a1b)}
+.fg .fg-mono{font-family:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12.5px}
+.fg .fg-head{font-weight:600}
+.fg .fg-box{fill:none;stroke:var(--ink,#151a1b);stroke-width:1.2}
+.fg .fg-box-hot{fill:none;stroke:var(--ink,#151a1b);stroke-width:2.4}
+.fg .fg-box-off{fill:none;stroke:var(--ink,#151a1b);stroke-width:1.2;stroke-dasharray:4 4}
+.fg .fg-line{fill:none;stroke:var(--ink,#151a1b);stroke-width:1.3}
+.fg .fg-line-off{fill:none;stroke:var(--ink,#151a1b);stroke-width:1.2;stroke-dasharray:4 4}
+.fg .fg-m{fill:var(--ink,#151a1b)}
+</style>
+<defs>
+<marker id="fg-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fg-m" d="M0 1 10 5 0 9z"/></marker>
+</defs>
+<text x="20" y="28" text-anchor="start" class="fg-head">Before</text>
+<text x="390" y="28" text-anchor="start" class="fg-head">After</text>
+<rect x="27" y="52" width="62" height="30" rx="4" class="fg-box"/>
+<text x="58" y="71.5" text-anchor="middle">thread 0</text>
+<rect x="23" y="150" width="70" height="36" rx="0" class="fg-box-hot"/>
+<text x="58" y="173" text-anchor="middle" class="fg-mono">0</text>
+<rect x="97" y="52" width="62" height="30" rx="4" class="fg-box"/>
+<text x="128" y="71.5" text-anchor="middle">thread 1</text>
+<rect x="93" y="150" width="70" height="36" rx="0" class="fg-box"/>
+<text x="128" y="173" text-anchor="middle" class="fg-mono">1</text>
+<rect x="167" y="52" width="62" height="30" rx="4" class="fg-box"/>
+<text x="198" y="71.5" text-anchor="middle">thread 2</text>
+<rect x="163" y="150" width="70" height="36" rx="0" class="fg-box"/>
+<text x="198" y="173" text-anchor="middle" class="fg-mono">2</text>
+<rect x="237" y="52" width="62" height="30" rx="4" class="fg-box"/>
+<text x="268" y="71.5" text-anchor="middle">thread 3</text>
+<rect x="233" y="150" width="70" height="36" rx="0" class="fg-box"/>
+<text x="268" y="173" text-anchor="middle" class="fg-mono">3</text>
+<rect x="303" y="150" width="30" height="36" rx="0" class="fg-box"/>
+<text x="318" y="172" text-anchor="middle">…</text>
+<text x="318" y="71" text-anchor="middle">…</text>
+<line x1="58" y1="82" x2="58" y2="148" class="fg-line" marker-end="url(#fg-a)"/>
+<line x1="128" y1="82" x2="128" y2="148" class="fg-line" marker-end="url(#fg-a)"/>
+<line x1="198" y1="82" x2="198" y2="148" class="fg-line" marker-end="url(#fg-a)"/>
+<line x1="268" y1="82" x2="268" y2="148" class="fg-line" marker-end="url(#fg-a)"/>
+<text x="66" y="120" text-anchor="start" class="fg-mono">store</text>
+<text x="23" y="208" text-anchor="start" class="fg-mono">%tmp</text>
+<rect x="397" y="52" width="62" height="30" rx="4" class="fg-box"/>
+<text x="428" y="71.5" text-anchor="middle">thread 0</text>
+<rect x="393" y="150" width="70" height="36" rx="0" class="fg-box-hot"/>
+<text x="428" y="173" text-anchor="middle" class="fg-mono">0</text>
+<rect x="467" y="52" width="62" height="30" rx="4" class="fg-box"/>
+<text x="498" y="71.5" text-anchor="middle">thread 1</text>
+<rect x="463" y="150" width="70" height="36" rx="0" class="fg-box"/>
+<text x="498" y="173" text-anchor="middle" class="fg-mono">1</text>
+<rect x="537" y="52" width="62" height="30" rx="4" class="fg-box"/>
+<text x="568" y="71.5" text-anchor="middle">thread 2</text>
+<rect x="533" y="150" width="70" height="36" rx="0" class="fg-box"/>
+<text x="568" y="173" text-anchor="middle" class="fg-mono">2</text>
+<rect x="607" y="52" width="62" height="30" rx="4" class="fg-box"/>
+<text x="638" y="71.5" text-anchor="middle">thread 3</text>
+<rect x="603" y="150" width="70" height="36" rx="0" class="fg-box"/>
+<text x="638" y="173" text-anchor="middle" class="fg-mono">3</text>
+<rect x="673" y="150" width="30" height="36" rx="0" class="fg-box"/>
+<text x="688" y="172" text-anchor="middle">…</text>
+<text x="688" y="71" text-anchor="middle">…</text>
+<line x1="428" y1="150" x2="428" y2="84" class="fg-line" marker-end="url(#fg-a)"/>
+<line x1="428" y1="150" x2="498" y2="84" class="fg-line" marker-end="url(#fg-a)"/>
+<line x1="428" y1="150" x2="568" y2="84" class="fg-line" marker-end="url(#fg-a)"/>
+<line x1="428" y1="150" x2="638" y2="84" class="fg-line" marker-end="url(#fg-a)"/>
+<text x="650" y="120" text-anchor="start" class="fg-mono">load</text>
+<text x="393" y="208" text-anchor="start" class="fg-mono">%p</text>
+<line x1="360" y1="14" x2="360" y2="216" class="fg-line-off"/>
+<text x="360" y="238" text-anchor="middle" class="fg-mono">gpu.barrier</text>
+</svg>
