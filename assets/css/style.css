@@ -132,7 +132,6 @@ a { color: inherit; }
   background: var(--paper);
   border-block-color: var(--rule);
   color: var(--ink);
-  box-shadow: inset 3px 0 var(--accent);
 }
 .post-list a[aria-current="page"] .post-title { font-weight: 500; }
 
@@ -280,7 +279,6 @@ a { color: inherit; }
   #post-nav, .side-foot { display: none; grid-column: 1 / -1; }
   .toc.open #post-nav { display: block; margin-top: .7rem; border-top: 1px solid var(--rule); }
   .toc.open ~ .side-foot { display: block; padding: .9rem 0 .4rem; }
-  .post-list a[aria-current="page"] { box-shadow: inset 3px 0 var(--accent); }
 
   .main { padding: 2.25rem 1.25rem 4rem; }
   .facts > div { grid-template-columns: 6.5rem minmax(0, 1fr); }
